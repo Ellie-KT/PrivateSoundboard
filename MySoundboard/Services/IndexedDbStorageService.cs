@@ -64,4 +64,9 @@ public sealed class IndexedDbStorageService
     {
         await _jsRuntime.InvokeVoidAsync("indexedDbStorage.deleteAudio", key);
     }
+
+    public async Task DeleteSectionsAsync(int sectionId)
+    {
+        await _jsRuntime.InvokeVoidAsync("indexedDbStorage.deleteSection", sectionId);
+    }
 }

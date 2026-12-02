@@ -6,7 +6,7 @@
         public string Name { get; set; }
         public string Color { get; set; } = "#5308cc";
         public int Position { get; set; }
-        public int ButtonCout { get; set; }
+        public int ButtonCount { get; set; }
         public string? IconPath { get; set; }
 
 
@@ -22,7 +22,7 @@
                    Name       == other.Name && 
                    Color      == other.Color &&
                    Position   == other.Position &&
-                   ButtonCout == other.ButtonCout &&
+                   ButtonCount == other.ButtonCount &&
                    IconPath   == other.IconPath;
         }
 

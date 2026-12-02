@@ -136,7 +136,121 @@ window.indexedDbStorage = (() => {
         return true;
     }
 
+    async function addSection(section) {
+        const sections = await loadSections();
+        const created = { ...section, position: section.position ?? sections.length, soundsInSection: section.soundsInSection ?? [] };
+        sections.push(created);
+        await saveSections(sections);
+        return created;
+    }
+
+    async function updateSection(section) {
+        const sections = await loadSections();
+        const index = sections.findIndex(s => s.id === section.id);
+        if (index < 0) {
+            return false;
+        }
+
+        sections[index] = { ...sections[index], ...section, soundsInSection: section.soundsInSection ?? sections[index].soundsInSection };
+        await saveSections(sections);
+        return true;
+    }
+
+    async function deleteSection(sectionId) {
+        const sections = await loadSections();
+        const section = sections.find(s => s.id === sectionId);
+        if (!section) {
+            return false;
+        }
+
+        for (const sound of section.soundsInSection ?? []) {
+            if (sound.audioKey) {
+                stopAudio(sound.audioKey);
+                await deleteAudio(sound.audioKey);
+            }
+        }
+
+        await saveSections(sections.filter(s => s.id !== sectionId));
+        return true;
+    }
+
+    async function addSound(sectionId, sound, inputElement) {
+        const sections = await loadSections();
+        const section = sections.find(s => s.id === sectionId);
+        if (!section) {
+            return null;
+        }
+
+        section.soundsInSection ??= [];
+        const created = { ...sound, sectionId, position: sound.position ?? section.soundsInSection.length };
+
+        if (inputElement) {
+            created.audioKey = created.audioKey ?? `audio-${created.id}-${Date.now()}`;
+            if (!(await saveAudioFromInput(created.audioKey, inputElement))) {
+                created.audioKey = sound.audioKey ?? null;
+            }
+        }
+
+        section.soundsInSection.push(created);
+        section.buttonCount = section.soundsInSection.length;
+        await saveSections(sections);
+        return created;
+    }
+
+    async function updateSound(sound, inputElement) {
+        const sections = await loadSections();
+        for (const section of sections) {
+            const list = section.soundsInSection ?? [];
+            const index = list.findIndex(s => s.id === sound.id);
+            if (index < 0) {
+                continue;
+            }
+
+            const updated = { ...list[index], ...sound };
+            if (inputElement && inputElement.files && inputElement.files[0]) {
+                updated.audioKey = updated.audioKey ?? `audio-${updated.id}-${Date.now()}`;
+                stopAudio(updated.audioKey);
+                await saveAudioFromInput(updated.audioKey, inputElement);
+            }
+
+            list[index] = updated;
+            await saveSections(sections);
+            return true;
+        }
+
+        return false;
+    }
+
+    async function deleteSound(soundId) {
+        const sections = await loadSections();
+        for (const section of sections) {
+            const list = section.soundsInSection ?? [];
+            const sound = list.find(s => s.id === soundId);
+            if (!sound) {
+                continue;
+            }
+
+            if (sound.audioKey) {
+                stopAudio(sound.audioKey);
+                await deleteAudio(sound.audioKey);
+            }
+
+            section.soundsInSection = list.filter(s => s.id !== soundId);
+            section.buttonCount = section.soundsInSection.length;
+            await saveSections(sections);
+            return true;
+        }
+
+        return false;
+    }
+
     return {
+        addSection,
+        updateSection,
+        deleteSection,
+        addSound,
+        updateSound,
+        deleteSound,
         playAudio,
         loadSections,
         saveSections,

@@ -199,6 +199,8 @@
 @using MySoundboard.Models
 @using MySoundboard.Pages
 @using MySoundboard.Components
+@using MySoundboard.Services
+@inject IndexedDbStorageService StorageService
 
 <section class="section">
     <div class="section-header" style="background-color: @Section.Color;">
@@ -300,7 +302,8 @@
     {
         if (await _confirmDeleteModal.ShowAsync() == ConfirmDialogueModal.Response.Confirm)
         {
-            // TODO
+            await StorageService.DeleteSectionsAsync(Section.Id);
+            await OnSectionChanged.InvokeAsync();
         }
         
         CloseMenu();
