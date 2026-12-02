@@ -263,7 +263,7 @@
     /// <returns>True if all required fields are filled, otherwise false.</returns>
     private bool RequiredFieldsFilled()
     {
-        return !(string.IsNullOrWhiteSpace(_currentSound.Name));
+        return !(string.IsNullOrWhiteSpace(_currentSound.Name) || string.IsNullOrWhiteSpace(_currentSound.FilePath));
     }
 
     /// <summary>

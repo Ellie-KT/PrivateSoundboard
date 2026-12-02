@@ -8,7 +8,7 @@
     .card {
     background-color: var(--card-bg);
     border-radius: var(--radius);
-    padding: 22px 24px;
+    padding: 10px 12px;
     padding-bottom: 5px;
     border: 1px solid var(--border);
     cursor: pointer;
@@ -20,23 +20,6 @@
     transform: translateY(-4px);
     box-shadow: var(--shadow-sm);
     border-color: var(--primary);
-    }
-
-    .card-badge {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    height: 28px;
-    padding: 0 12px;
-    border-radius: 999px;
-    background-color: var(--primary-soft);
-    color: var(--primary);
-    font-size: 0.75rem;
-    font-weight: 600;
-    margin-bottom: 12px;
-    letter-spacing: 0.04em;
-    width: fit-content;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     }
 
     .card h3 {
@@ -52,38 +35,33 @@
     line-height: 1.45;
     }
 
-    .card .pin-icon {
-    visibility: hidden;
-    position: absolute;
-    top: calc(0% + 10px);
-    right: calc(0% + 10px);
-    fill: lightgray;
-    transition: transform 0.1s ease;
-    }
-
-    .card:hover .pin-icon {
+    .card:hover {
     visibility: visible;
     }
 
-    .pin-icon:hover {
-    fill: gray;
-    transform: scale(1.2);
+    .add-card-inner {
+        width: 100%;
+        border: 5px solid #d2b48c;
+        border-radius: 0.65rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 20px;
     }
 </style>
 
 <div class="card" tabindex="0" @onclick="PlaySound">
-    
-
-    <span class="card-badge">@badge</span>
-    <h3>@title</h3>
-    <p class="text-danger">@_errorMessage</p>
+    <div class="add-card-inner" style="border-color: @(Sound?.Color ?? "#d2b48c");">
+        <span class="card-badge">@badge</span>
+        <h3>@title</h3>
+        <p class="text-danger">@_errorMessage</p>
+    </div>
 </div>
 
 @code 
 {
-    public static string ActivePage { get; set; }
-    public static bool SkipNextReset { get; set; }
-
     [Parameter] public string badge { get; set; }
     [Parameter] public string title { get; set; }
     [Parameter] public string href { get; set; }
