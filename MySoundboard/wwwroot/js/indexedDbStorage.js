@@ -136,6 +136,30 @@ window.indexedDbStorage = (() => {
         return true;
     }
 
+    function getAudioState(key) {
+        const entry = playing.get(key);
+        if (!entry) {
+            return null;
+        }
+        const d = entry.audio.duration;
+        return [entry.audio.currentTime, Number.isFinite(d) ? d : 0];
+    }
+
+    function seekAudio(key, time) {
+        const entry = playing.get(key);
+        if (entry) {
+            entry.audio.currentTime = time;
+        }
+    }
+
+    function syncRange(el, max, value) {
+        if (!el) {
+            return;
+        }
+        el.max = max;
+        el.value = value;
+    }
+
     async function addSection(section) {
         const sections = await loadSections();
         const created = { ...section, position: section.position ?? sections.length, soundsInSection: section.soundsInSection ?? [] };
@@ -252,6 +276,9 @@ window.indexedDbStorage = (() => {
         updateSound,
         deleteSound,
         playAudio,
+        getAudioState,
+        seekAudio,
+        syncRange,
         loadSections,
         saveSections,
         saveAudioFromInput,

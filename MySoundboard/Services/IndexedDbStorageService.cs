@@ -60,6 +60,21 @@ public sealed class IndexedDbStorageService
         return await _jsRuntime.InvokeAsync<bool>("indexedDbStorage.playAudio", key);
     }
 
+    public async Task<double[]?> GetAudioStateAsync(string key)
+    {
+        return await _jsRuntime.InvokeAsync<double[]?>("indexedDbStorage.getAudioState", key);
+    }
+
+    public async Task SeekAudioAsync(string key, double time)
+    {
+        await _jsRuntime.InvokeVoidAsync("indexedDbStorage.seekAudio", key, time);
+    }
+
+    public async Task SyncRangeAsync(ElementReference element, double max, double value)
+    {
+        await _jsRuntime.InvokeVoidAsync("indexedDbStorage.syncRange", element, max, value);
+    }
+
     public async Task DeleteAudioAsync(string key)
     {
         await _jsRuntime.InvokeVoidAsync("indexedDbStorage.deleteAudio", key);

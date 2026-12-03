@@ -1,0 +1,166 @@
+﻿@inject NavigationManager NavigationManager
+@inject MySoundboard.Services.IndexedDbStorageService StorageService
+@using MySoundboard.Models
+@using MySoundboard.Pages
+@using MySoundboard.Components
+
+<style>
+    .card {
+    background-color: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 10px 12px;
+    padding-bottom: 5px;
+    border: 1px solid var(--border);
+    cursor: pointer;
+    box-shadow: var(--shadow-xs);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-sm);
+    border-color: var(--primary);
+    }
+
+    .card h3 {
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+    letter-spacing: -0.01em;
+    }
+
+    .card p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+    }
+
+    .card:hover {
+    visibility: visible;
+    }
+
+    .add-card-inner {
+        width: 100%;
+        border: 5px solid #d2b48c;
+        border-radius: 0.65rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 20px;
+    }
+</style>
+
+<div class="card" tabindex="0" @onclick="PlaySound">
+    <div class="add-card-inner" style="border-color: @(Sound?.Color ?? "#d2b48c");">
+        <span class="card-badge">@badge</span>
+        <h3>@title</h3>
+        <p class="text-danger">@_errorMessage</p>
+        @if (_isPlaying)
+        {
+            <div style="width:100%;" @onclick:stopPropagation="true">
+                <input type="range" style="width:100%;" min="0" max="@_duration.ToString("0.###", System.Globalization.CultureInfo.InvariantCulture)" step="0.1"
+                       value="@_position.ToString("0.###", System.Globalization.CultureInfo.InvariantCulture)" @oninput="OnSeek" />
+                <small>@FormatTime(_position) / @FormatTime(_duration)</small>
+            </div>
+        }
+    </div>
+</div>
+
+@code 
+{
+    [Parameter] public string badge { get; set; }
+    [Parameter] public string title { get; set; }
+    [Parameter] public string href { get; set; }
+    [Parameter] public string description { get; set; }
+    [Parameter] public SoundModel Sound { get; set; }
+
+
+
+
+    private bool   _isPlaying;
+    private double _position;
+    private double _duration;
+    private bool   _polling;
+
+    private static string FormatTime(double seconds)
+    {
+        var t = TimeSpan.FromSeconds(seconds);
+        return $"{(int)t.TotalMinutes}:{t.Seconds:00}";
+    }
+
+    private async Task OnSeek(ChangeEventArgs e)
+    {
+        if (double.TryParse(e.Value?.ToString(), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var time))
+        {
+            _position = time;
+            await StorageService.SeekAudioAsync(Sound.AudioKey!, time);
+        }
+    }
+
+    private async Task PollAsync()
+    {
+        if (_polling) return;
+        _polling = true;
+        try
+        {
+            while (true)
+            {
+                var state = await StorageService.GetAudioStateAsync(Sound.AudioKey!);
+                if (state is null)
+                {
+                    break;
+                }
+                _position = state[0];
+                _duration = state[1];
+                _isPlaying = true;
+                StateHasChanged();
+                await Task.Delay(250);
+            }
+        }
+        catch (Exception)
+        {
+        }
+        finally
+        {
+            _polling   = false;
+            _isPlaying = false;
+            _position = 0;
+            _duration = 0;
+            StateHasChanged();
+        }
+    }
+
+    private bool _loading = true;
+    private string? _errorMessage;
+
+    private async Task PlaySound()
+    {
+        _errorMessage = null;
+        if (string.IsNullOrEmpty(Sound?.AudioKey))
+        {
+            _errorMessage = "Keine Audiodatei hinterlegt.";
+            return;
+        }
+
+        try
+        {
+            if (!await StorageService.PlayAudioAsync(Sound.AudioKey))
+            {
+                _errorMessage = "Audiodatei nicht gefunden.";
+            }
+            else
+            {
+                _ = PollAsync();
+            }
+        }
+        catch (Exception ex)
+        {
+            _errorMessage = ex.Message;
+        }
+    }
+
+
+
+}

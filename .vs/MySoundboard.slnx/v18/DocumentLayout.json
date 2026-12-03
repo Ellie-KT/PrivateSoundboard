@@ -3,28 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\components\\audiosection.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\components\\audiosection.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\components\\button.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\components\\button.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\services\\indexeddbstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\services\\indexeddbstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\wwwroot\\js\\indexeddbstorage.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\wwwroot\\js\\indexeddbstorage.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\components\\audiosection.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\components\\audiosection.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\models\\soundmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -47,16 +39,8 @@
       "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\components\\sectionmodalview.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\wwwroot\\js\\indexeddbstorage.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\wwwroot\\js\\indexeddbstorage.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\wwwroot\\js\\indexeddbstorage.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
       "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\wwwroot\\js\\indexeddbstorage.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|c:\\users\\z0318511\\onedrive - zf friedrichshafen ag\\dokumente\\#projekte\\mysoundboard\\code\\mysoundboard\\components\\button.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{4547FD66-F6C5-A899-858F-47EAE85A9217}|MySoundboard\\MySoundboard.csproj|solutionrelative:mysoundboard\\components\\button.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,11 +50,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 9,
               "Title": "indexedDbStorage.md",
               "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\wwwroot\\js\\indexedDbStorage.md",
               "RelativeDocumentMoniker": "MySoundboard\\wwwroot\\js\\indexedDbStorage.md",
@@ -83,83 +67,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainLayout.razor.css",
-              "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Layout\\MainLayout.razor.css",
-              "RelativeDocumentMoniker": "MySoundboard\\Layout\\MainLayout.razor.css",
-              "ToolTip": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Layout\\MainLayout.razor.css",
-              "RelativeToolTip": "MySoundboard\\Layout\\MainLayout.razor.css",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBkAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-12-03T09:53:12.556Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainLayout.razor",
-              "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Layout\\MainLayout.razor",
-              "RelativeDocumentMoniker": "MySoundboard\\Layout\\MainLayout.razor",
-              "ToolTip": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Layout\\MainLayout.razor",
-              "RelativeToolTip": "MySoundboard\\Layout\\MainLayout.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-03T09:53:12.114Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "NavMenu.razor.css",
-              "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Layout\\NavMenu.razor.css",
-              "RelativeDocumentMoniker": "MySoundboard\\Layout\\NavMenu.razor.css",
-              "ToolTip": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Layout\\NavMenu.razor.css",
-              "RelativeToolTip": "MySoundboard\\Layout\\NavMenu.razor.css",
-              "ViewState": "AgIAADIAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-12-03T09:53:10.749Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "NavMenu.razor",
-              "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Layout\\NavMenu.razor",
-              "RelativeDocumentMoniker": "MySoundboard\\Layout\\NavMenu.razor",
-              "ToolTip": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Layout\\NavMenu.razor",
-              "RelativeToolTip": "MySoundboard\\Layout\\NavMenu.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-03T09:53:09.703Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
               "Title": "indexedDbStorage.js",
               "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\wwwroot\\js\\indexedDbStorage.js",
               "RelativeDocumentMoniker": "MySoundboard\\wwwroot\\js\\indexedDbStorage.js",
               "ToolTip": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\wwwroot\\js\\indexedDbStorage.js",
               "RelativeToolTip": "MySoundboard\\wwwroot\\js\\indexedDbStorage.js",
-              "ViewState": "AgIAAIwAAAAAAAAAAAAAwJ4AAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAhwLYAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-11-25T11:36:27.885Z"
+              "WhenOpened": "2026-11-25T11:36:27.885Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "IndexedDbStorageService.cs",
               "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Services\\IndexedDbStorageService.cs",
               "RelativeDocumentMoniker": "MySoundboard\\Services\\IndexedDbStorageService.cs",
               "ToolTip": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Services\\IndexedDbStorageService.cs",
               "RelativeToolTip": "MySoundboard\\Services\\IndexedDbStorageService.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAWwEEAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAewEYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T11:03:26.832Z"
+              "WhenOpened": "2026-11-19T11:03:26.832Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 6,
               "Title": "Home.razor",
               "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Pages\\Home.razor",
               "RelativeDocumentMoniker": "MySoundboard\\Pages\\Home.razor",
@@ -171,7 +105,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 8,
               "Title": "SectionModalView.razor",
               "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Components\\SectionModalView.razor",
               "RelativeDocumentMoniker": "MySoundboard\\Components\\SectionModalView.razor",
@@ -183,7 +117,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 7,
               "Title": "ButtonModalView.razor",
               "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Components\\ButtonModalView.razor",
               "RelativeDocumentMoniker": "MySoundboard\\Components\\ButtonModalView.razor",
@@ -195,7 +129,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "AudioSection.razor",
               "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Components\\AudioSection.razor",
               "RelativeDocumentMoniker": "MySoundboard\\Components\\AudioSection.razor",
@@ -203,24 +137,24 @@
               "RelativeToolTip": "MySoundboard\\Components\\AudioSection.razor",
               "ViewState": "AgIAAB4BAAAAAAAAAAAQwDABAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-18T12:53:58.531Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T12:53:58.531Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 0,
               "Title": "Button.razor",
               "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Components\\Button.razor",
               "RelativeDocumentMoniker": "MySoundboard\\Components\\Button.razor",
               "ToolTip": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Components\\Button.razor",
               "RelativeToolTip": "MySoundboard\\Components\\Button.razor",
-              "ViewState": "AgIAADwAAAAAAAAAAAAAADIAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAQwIEAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-18T12:03:50.04Z"
+              "WhenOpened": "2026-11-18T12:03:50.04Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "SoundModel.cs",
               "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Models\\SoundModel.cs",
               "RelativeDocumentMoniker": "MySoundboard\\Models\\SoundModel.cs",
@@ -232,7 +166,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 5,
               "Title": "SectionModel.cs",
               "DocumentMoniker": "C:\\Users\\Z0318511\\OneDrive - ZF Friedrichshafen AG\\Dokumente\\#Projekte\\MySoundboard\\code\\MySoundboard\\Models\\SectionModel.cs",
               "RelativeDocumentMoniker": "MySoundboard\\Models\\SectionModel.cs",
