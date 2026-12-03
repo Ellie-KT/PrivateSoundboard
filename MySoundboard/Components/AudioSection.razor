@@ -50,8 +50,9 @@
         border-radius: var(--radius);
         margin-bottom: 16px;
         box-shadow: var(--shadow-xs);
-        overflow: hidden;
-        max-height: calc(100vh - 150px);
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
         display: flex;
         flex-direction: column;
         @(hasVerticalFill ? "min-height: calc(100vh - 150px);" : "")
@@ -141,16 +142,12 @@
         z-index: 1000;
     }
 
-    .section-body-scrollable {
-        flex: 1;
-        min-height: 0;
-        overflow-y: auto;
-    }
-
     .grid {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
         gap: 24px;
+        width: 100%;
+        align-items: start;
     }
 
     .add-field-card {
@@ -193,6 +190,44 @@
         color: #d2b48c;
         font-weight: 600;
     }
+
+    @@media (max-width: 600px) {
+        header {
+            padding: 24px 16px 16px;
+        }
+
+        main {
+            padding: 8px;
+        }
+
+        .section-body {
+            padding: 10px;
+        }
+
+        .grid {
+            grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+            gap: 8px;
+        }
+
+        .add-field-card {
+            padding: 6px;
+        }
+
+        .add-field-inner {
+            min-height: 72px;
+            padding: 6px 8px;
+            gap: 2px;
+            border-width: 2px;
+        }
+
+        .add-field-plus {
+            font-size: 1.6rem;
+        }
+
+        .add-field-text {
+            display: none;
+        }
+    }
 </style>
 
 @inject NavigationManager NavigationManager
@@ -230,7 +265,7 @@
         <p>@description</p>
     </div>
 
-    <div class="section-body @(bodyScrollable ? "section-body-scrollable" : string.Empty)">
+    <div class="section-body">
         <div class="grid">
             @ChildContent
             <button type="button" class="add-field-card" @onclick="(() => _addSoundModal.ShowAdd())">

@@ -14,6 +14,10 @@
     cursor: pointer;
     box-shadow: var(--shadow-xs);
     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
     }
 
     .card:hover {
@@ -118,6 +122,35 @@
         color: #555;
         font-variant-numeric: tabular-nums;
     }
+
+    @@media (max-width: 600px) {
+        .add-card-inner {
+            height: auto;
+            min-height: 72px;
+            border-top-width: 4px;
+            padding: 6px 8px;
+            gap: 2px;
+        }
+
+        .card h3 {
+            font-size: 0.8rem;
+            margin-bottom: 0;
+        }
+
+        .sb-card .card-badge {
+            font-size: 0.6rem;
+            padding: 1px 7px;
+        }
+
+        .sb-error {
+            font-size: 0.65rem;
+            min-height: 0;
+        }
+
+        .sb-player small {
+            font-size: 0.65rem;
+        }
+    }
 </style>
 
 <div class="card sb-card @(_isPlaying ? "sb-playing" : "")" tabindex="0" @onclick="PlaySound" style="--accent: @(Sound?.Color ?? "#d2b48c");">
@@ -129,7 +162,7 @@
             {
                 <input @ref="_range" type="range" min="0"
                        @oninput="OnSeek" />
-                <small>@FormatTime(_position) / @FormatTime(_duration)</small>
+                <small>▶ @FormatTime(_position) / @FormatTime(_duration)</small>
             }
             else
             {
