@@ -1,11 +1,16 @@
 ﻿@inherits LayoutComponentBase
 <div class="page">
-    <div class="sidebar">
-        <NavMenu />
+    @if (sidebarOpen)
+    {
+        <div class="sidebar-backdrop" @onclick="CloseSidebar"></div>
+    }
+    <div class="sidebar @(sidebarOpen ? "open" : null)">
+        <NavMenu OnNavigate="CloseSidebar" />
     </div>
 
     <main>
         <div class="top-row px-4">
+            <button class="sidebar-toggle" title="Menü" @onclick="ToggleSidebar">&#9776;</button>
             <a href="https://learn.microsoft.com/aspnet/core/" target="_blank">About</a>
         </div>
 
@@ -14,3 +19,11 @@
         </article>
     </main>
 </div>
+
+@code {
+    private bool sidebarOpen;
+
+    private void ToggleSidebar() => sidebarOpen = !sidebarOpen;
+
+    private void CloseSidebar() => sidebarOpen = false;
+}
